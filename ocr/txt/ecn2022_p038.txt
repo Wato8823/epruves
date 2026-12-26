@@ -1,6 +1,6 @@
-y
+,
 c) Les dextrans
-IRR- En cas de nécessité de prévention médicamenteuse de la toxoplasmose chez la
+| RR- En cas de nécessité de prévention médicamenteuse de La toxoplasmose chez la
 femme enceinte, quelle proposition médicamenteuse faite vous ?
 a) Sulfadoxyne
 b) Pyriméthamine
@@ -14,8 +14,8 @@ du patient.
 a) La mise sous antalgique de premier palier
 b) La mise sous traitement antirétroviral
 c) La mise sous acyclovir
-d) L'abstention thérapeutique
-e) Le traitement des vésicules par les antiseptiques
+d) L'abstention thérapeutique >=
+e) Le traitement des vésicules par les antisepüiques
 190- Le risque majeur à éviter lors du traitement médical du diabète sucré par les
 insulines est
 a) Le coma hypoglycémique

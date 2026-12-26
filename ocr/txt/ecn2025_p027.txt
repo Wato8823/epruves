@@ -1,36 +1,35 @@
-| LePPF (c96707297)
-a-_ Acide ibandronique
-| b- La vitamine D
+Le PPF (c90#07#393)
+a- Acide ibandronique
+b- La vitamine D
 c-_ Le calcium
 d- La Raloxifène
 e- L’œstradiol
-<vité
-143- Parmi les propositions suivantes, laquelle n’est pas applicable à la mesure d'UnÉ api
+143- Parmi les propositions suivantes, laquelle n’est pas applicable à la mesure d’une activité
 enzymatique ?
 a- Un dosage pondéral de l’enzyme permet de l’évaluer
 b- L'activité mesurée dépend de la nature du substrat choisi
-c- Elle est influencée par le pH et la température du milieu caction
-d- L'activité catalytique se mesure par la détermination de la vitesse maximale de Ja réac
-enzymatique se silé
-e- Un katal correspond à la quantité d’enzyme qui transforme une mole de substrat par se
+e- Elle est influencée par le pH et la température du milieu saction
+d- L'activité catalytique se mesure par la détermination de Ja vitesse maximale de la réac
+enzymatique sconde
+e- Un katal correspond à la quantité d’enzyme qui transforme Une mole de substrat par se
 144- Parmi les situations suivantes, laquelle n’est pas une cause d’acidose métabolique ?
-a- Diarrhée aiguë
+a-  Diarrhée aiguë
 b- Diabète de type I décompensé
 c- Vomissements répétés
 d- Intoxication par l’éthylène glycol
-e- Insuffisance rénale terminale ë
+e- Insuffisance rénale terminale .
 145- Parmi les couples de marqueurs de la fonction cardiaque suivants, lequel est le plus pertinent
 de prescrire dans le cadre d’une suspicion d’infarctus du myocarde ?
 a- CPK-MB et LDH
-b-  Troponine I et myoglobine
+b- Troponine I et myoglobine
 c- Myoglobine et BNP
 d- ASAT et troponine C
 e- CPK et troponine C
-146- A propos des cancers de la thyroïde, quelle affirmation parmi les suivantes est exacte 3
+146- A propos des cancers de la thyroïde, quelle affirmation parmi les suivantes est exacte ?
 a- Seule la scintigraphie permet de distinguer un nodule thyroïdien bénin d’un nodule malin
 b- Le bilan thyroïdien est indispensable au diagnostic
 c- Les cancers de la thyroïde ne métastasent jamais
-» d- Uncancer épithélial dérivé des cellules C peut être associé à un phéochromocytome
+: d- Uncancer épithélial dérivé des cellules C peut être associé à un phéochromocytome
 e- Lors d’un cancer épithélial dérivé des cellules C, la TSH est systématiquement effondrée
 147- Parmi les tests biologiques suivants, un seul permet d’explorer une réaction inflammatoire
 hépatique. Lequel ?
@@ -39,8 +38,8 @@ b- Phosphatases alcalines
 c- Gammaglobulines
 d- Bilirubine totale
 e- Gamma Glutamyltransférase
-148- Quelle proposition parmi les suivantes ne concerne pas les hypercorticismes métaboli 9»
-a- On observe souvent une intolérance au glucose oliques ?
+148- Quelle proposition parmi les suivantes ne concerne pas les hypercorticism é î
+a- On observe souvent une intolérance au glucose es métaboliques ?
 b- La maladie de Cushing en fait partie
-c- Les examens de dépistage comprennent le dosage du cortisol libre urinaï ‘
-nychtéméral de la cortisolémie ire et l'analyse du rythme
+c- Les examens de dépistage comprennent le dosage du cortisol libre urinair '
+nychtéméral de Ja cortisolémie e et l'analyse du rythme

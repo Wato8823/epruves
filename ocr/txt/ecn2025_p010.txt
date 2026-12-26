@@ -1,47 +1,48 @@
-; a ....
-| cet
-- Il appartient à la classe des triazolés ai
-b- Son action dans la cryptococcose cérébrale est liée au fait qu'il t ; Ï
-- méningée pin par. barrière hémato-
-- Il s'élimine essentiellement par voie rénale ;
-- Son site d'action sur la cellule fongique est la membrane ;
-- Son absorption digestive est modifiée par les repas a
-â
-} Parmi les propositions suivantes concernant le traitement antibiotique d'une cystite
-à Escherichia coli chez une femme de 25 ans, laquelle est exacte ? simple
-- Il nécessite une administration parentérale du traitement
-- Il repose sur la prescription de fosfomycin trométamol
-< Il est prescrit pendant 14 jours
-Il est prescrit après la réalisation d'un ECBU
-ll est associé à un conseil hygiéno-diététique de restriction hydrique
-- Parmi les propositions suivantes concernant les aminosides, laquelle est fausse ?
-Ils se fixent au niveau de la sous-unité 30S des ribosomes bactériens
-Ils sont inactifs sur les bactéries anaérobies strictes
-- Ils sont réservés au traitement des infections urinaires basses
-Ils peuvent être inactivés par des acétyltransférases bactériennes
-_ On peut les utiliser en association avec des t3-lactamines
-3- Concernant les interactions ligands-récepteurs, que représente la constante de dissociation
-_ à l'équilibre Kd ?
-L'effet physiologique maximal
-- Le nombre total de sites de liaison
-* La concentration en ligand requise pour occuper 50 % des récepteurs
-2 L'activité intrinsèque du ligand ‘
-La puissance du ligand
-- Parmi les molécules suivantes, laquelle possède des propriétés chimio-attractantes pour les
--_éosinophiles ?
-- TNF alpha UM
-: Interféron gamma
-: Eotaxine A
-5 IL-1 ;
-- Histamine
->- Quelle est la proposition exacte ? En épidémiologie, la létalité est Ÿ
-Le nombre total de cas d'une maladie donnée existant à un moment donné
-» Le nombre de nouveaux cas survenant dans une population donnée pendant une période donnée
-» La proportion de décès survenant au cours d'une période donnée parmi les nouveaux cas d'une
-* maladie
-L'ensemble des maladies existant dans une population
-* Le rapport entre le nombre annuel de décès et l'effectif de la population au milieu de l'année
+|
+| Le Pbr (696 70#202)
+| a- Il appartient à la classe des triazolés
+| b- Son action dans la cryptococcose cérébrale est liée au fait qu'il traverse la barrière he
+Ï méningée re hémato-
+| c- Il s'élimine essentiellement par voie rénale
+Ë d-_ Son site d'action sur la cellule fongique est la membrane
+| e- Son absorption digestive est modifiée par les repas
+Ê
+Ë 41- Parmi les propositions suivantes concernant le traitement antibiotique d'une cystite 5j
+à Escherichia coli chez une femme de 25 ans, laquelle est exacte ? “ simple
+a- Il nécessite une administration parentérale du traitement
+Ë b- Il repose sur la prescription de fosfomyein trométamol
+| e- Il est prescrit pendant 14 jours
+| d- Il est prescrit après la réalisation d'un ECBU
+Ë e- Il est associé à un conseil hygiéno-diététique de restriction hydrique
+| 42- Parmi les propositions suivantes concernant les aminosides, laquelle est fausse ?
+a- Ils se fixent au niveau de la sous-unité 30S des ribosomes bactériens
+| b- Ils sont inactifs sur les bactéries anaérobies strictes
+c- Ils sont réservés au traitement des infections urinaires basses
+d- Ils peuvent être inactivés par des acétyltransférases bactériennes
+e- On peut les utiliser en association avec des t3-lactamines
+43- Concernant les interactions ligands-récepteurs, que représente la constante de dissociation
+à l'équilibre Kd ?
+a- L'effet physiologique maximal
+b- Le nombre total de sites de liaison
+c- La concentration en ligand requise pour occuper 50 % des récepteurs
+d- L'activité intrinsèque du ligand ê
+e- La puissance du ligand
+| 44- Parmi les molécules suivantes, laquelle possède des propriétés chimio-attractantes pour les
+| éosinophiles ?
+| a-  TNF alpha
+| b- Interféron gamma
+Ë c-  Eotaxine
+| d- IL-1
+| e-  Histamine
+Ç 45- Quelle est la proposition exacte ? En épidémiologie, la létalité est ÿ
+a- Le nombre total de cas d'une maladie donnée existant à un moment donné ;
+b- Le nombre de nouveaux cas survenant dans une population donnée pendant une période donnée
+c- La proportion de décès survenant au cours d'une période donnée parmi les nouveaux cas d'une
+maladie
+d- L'ensemble des maladies existant dans une population ;
+e- Le rapport entre le nombre annuel de décès et l'effectif de la population au milieu de l'année
 considérée
-ÿ- Parmi les propositions concernant l'intervalle de confiance ICy-aipra d'une moyenne
-- calculée à partir d'un échantillon de n valeurs, laquelle est exacte ?
-Il est plus large quand la valeur du risque alpha augmente EZ
+46- Parmi les propositions concernant l'intervalle de confiance IC;-aipha d'une moyenne
+; calculée à partir d'un échantillon de n valeurs, laquelle est exacte ?
+| a- Il est plus large quand la valeur du risque alpha augmente cé
+13

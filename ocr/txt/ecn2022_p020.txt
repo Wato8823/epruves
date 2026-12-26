@@ -1,40 +1,41 @@
-(
+| (
 102- Laquelle de ces familles de molécules ne dispose pas de molécules à activite,
 antidiabétiques
 a) Les inhibiteurs de la DPP 4
 b) Les inhibiteurs de tyrosine kinases
 | v) Les inhibiteurs de l'alpha glucosidase
-«d) Les analogues de GLP |
-c) Les insulino sécréteurs méglitinides
-103- lequel de ces principes actifs fait partie de la famille des échinocandines
+| dd) Les analogues de GLP |
+c) Lcs insulino sécréteurs méglitinides |
+1035 inci ‘fs fai ie de la famille des échinocandines
+> l.cquel de ces principes actifs fait partie
 a) La griséofulvine
 h) L'amphotéricine B
-c) L'itraconazole
+ec) L'itraconazole
 dd) Lu terbinafine
 «) la caspofongine
-| 104- Lequel de ces agents fongiques est associé à la teigne tondante
-a) «A\spergillus fumigatus
-pq h)_ Cundida tropicalis
-pui «) Hispoplasma capsulatum
-| «d) Trichophyton schocleinii
+1 10-- Lequel de ces agents fongiques est associé à la teigne tondante
+| a) Aspergillus fumigatus
+| h)  Cundida tropicalis
+I «) Hispoplasma capsulatum
+| d) Trichophyton schocleinii
 | ce) Mudurela mycetomi
-| 105- Lequel de ces marqueurs cst recherché dans le diagnostic de l'hyperthyroïc
-| (maladie de Basedow)
-| a) Le closage de la TSH
-| b) Le dosage de la parathormone
-| c) Lu recherche et le titrage des anticorps anti thyroglobulinc
-Ë d) La recherche de facteur nucléaire
-| . e) La recherche des anticorps stimulant le récepteur de la TSH
-| tOG- Lequel de ces pathogènes est associé à la gangrène gazeuse
-| a) Escherichia coli
-h) C ‘lostridium perfringens °
+IR 105- Lequel de ces marqueurs est recherché dans le diagnostic de l'hyperthyroïc
+l (maladie de Basedow)
+| a) Le losage de la TSH
+| h) Le dosage de la parathormone
+| c) Lu recherche et le titrage des anticorps anti thyroglobuline
+| | ed) La recherche de facteur nucléaire
+: e) La recherche des anticorps stimulant le récepteur de la TSH
+| 10G- Lequel de ces pathogénès est associé à la gangrène gazeuse
+| a) Escherichia coli ee
+| h) C “lostridium perfringens ‘
 ce) Pseudomonas earuginosa
-d) Campylobacter jejuni
+d) Cumpylobacter jejuni
 «) Listeria monocytogenes
 107- [Laquelle de ces voies d'administration des médicaments n’est pas une VC
 parentérale
 a) La voie intra articulaire
-b) La voic intrs rachidienne
-: c) La voie sous cutanée
+b) La voic intra rachidienne
+: ç) La voie sous cutanée
 d) La voie rectale
 Scanné avec CamScanner

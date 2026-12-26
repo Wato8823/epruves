@@ -32,7 +32,7 @@ let done = 0;
 await Promise.all(todo.map(async (f) => {
   const img = path.join(pagesDir, f);
   const out = path.join(txtDir, f.replace(/\.png$/, '.txt'));
-  const { data } = await scheduler.addJob('recognize', img);
+  const { data } = await scheduler.addJob('recognize', img, { tessedit_pageseg_mode: '6', user_defined_dpi: '300' }, { text: true });
   fs.writeFileSync(out, data.text, 'utf8');
   done++;
   const el = ((Date.now() - t0) / 1000).toFixed(0);

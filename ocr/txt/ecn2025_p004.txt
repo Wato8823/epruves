@@ -1,48 +1,47 @@
-M st LePBF (69670793) 0
-‘b- Elle peut survenir chez le diabétique de type 2 traité par la metformine a A 0
-c- Elle s'accompagne d'une hypokaliémie Le
-d- Elle peut entraîner un coma L
-e- Elle s'accompagne d'une hyperventilation à ë
-10- Chez un patient présentant une anémie mégalocytaire, quel est l'examen qui permet 4
-d'affirmer le diagnostic de maladie de Biermer ? .
-a: Dosage plasmatique de la vitamine B12 A
-b- Myélogramme > @
-e- Recherche d'anticorps anti-facteur intrinsèque 4
-d- Mesure du pH gastrique a
-e- Dosage de l'acide méthylmalonique urinaire 48
-;.
-11- Parmi les propositions suivantes concernant le virus de l'hépatite C, une seule est fausse. a f
-Laquelle ? ;
-a- Il appartient à la famille des Flaviviridae d #
--b- Le diagnostic d'hépatite C chronique est sérologique à 4
-- €- Sa réplication est freinée par des inhibiteurs de la polymérase E.. 14
-d- Le virion est enveloppé ee @
-e- Sa transmission est parentérale BL €
-12- Parmi les propositions suivantes concernant la tuberculose pulmonaire, laquelle est :.
-exacte ? B
-a- L'agent étiologique peut être cultivé sur gélose enrichie de sang La rifampicine en monothérapie .
-constitue l'antibiothérapie de 1ère intention E A
-b- La rifampicine en monothérapie constitue l'antibiothérapie de 1ère intention 48
-c- Il n'existe pas de prophylaxie vaccinale PQ
-d- L'infection peut être d'origine nosocomiale i À
-ve- L'agent étiologique survit dans l'environnement E, ä
-13- P armi les propositions suivantes concernant le mode de transmission des virus de A
-l'immunodéficience humaine (VIH), laquelle est fausse 2 # È
-a- Transmission par transfusion sanguine E
-b- Transmission par usage de drogues par voie intraveineuse 4
-@ Transmission par ingestion d'eau contaminée 9
-d- Transmission par l'allaitement maternel A
-e- Transmission sexuelle É
-14- Parmi les substances actives suivantes utilisées dans le traitement de la maladie de À
-Parkinson, laquelle ne possède pas de propriétés inhibitrices enzymatiques ? |
+Le PDF (6967073923)
+b- Elle peut survenir chez le diabétique de type 2 traité par la metformine
+c- Elle s'accompagne d'une hypokaliémie
+d- Elle peut entraîner un coma
+e- Elle s'accompagne d'une hyperventilation
+10- Chez un patient présentant une anémie mégalocytaire, quel est l'examen qui permet
+d'affirmer le diagnostic de maladie de Biermer ?
+a: Dosage plasmatique de la vitamine B12
+b- Myélogramme
+e- Recherche d'anticorps anti-facteur intrinsèque
+d- Mesure du pH gastrique
+e- Dosage de l'acide méthylmalonique urinaire
+11- Parmi les propositions suivantes concernant le virus de l'hépatite C, une seule est fausse.
+Laquelle ?
+a- Il appartient à la famille des Flaviviridae
+-b- Le diagnostic d'hépatite C chronique est sérologique
+-c- Sa réplication est freinée par des inhibiteurs de la polymérase
+d- Le virion est enveloppé
+e- Sa transmission est parentérale
+12- Parmi les propositions suivantes concernant la tuberculose pulmonaire, laquelle est
+exacte ?
+a- L'agent étiologique peut être cultivé sur gélose enrichie de sang La rifampicine en monothérapie ;
+constitue l'antibiothérapie de 1ère intention
+b- La rifampicine en monothérapie constitue l'antibiothérapie de 1ère intention
+c- Il n'existe pas de prophylaxie vaccinale
+d- L'infection peut être d'origine nosocomiale
+ve- L'agent étiologique survit dans l'environnement
+13- P armi les propositions suivantes concernant le mode de transmission des virus de
+l'immunodéficience humaine (VIH), laquelle est fausse ?
+a- Transmission par transfusion sanguine
+b- Transmission par usage de drogues par voie intraveineuse
+@ Transmission par ingestion d'eau contaminée
+d- Transmission par l'allaitement maternel
+e- Transmission sexuelle
+14- Parmi les substances actives suivantes utilisées dans le traitement de la maladie de
+Parkinson, laquelle ne possède pas de propriétés inhibitrices enzymatiques ?
 a-  Sélégiline
-b-  Ropinirole ]
-c-  Entacapone |
-d-  Carbidopa ; â
-e-  Bensérazide ;
-= : 15- Parmi les propositions suivantes concernant Escherichia coli, laquelle est fausse ?
-i a- C'est l'espèce bactérienne la plus fréquemment responsable de cystites {
-q b- Les souches entérotoxinogènes sont responsables de diarrhées du voyageur È
-; c- Les souches productrices de pénicillinase sont sensibles au céfotaxime |
-2 j
-5
+b-  Ropinirole
+c-  Entacapone
+d-  Carbidopa
+e-  Bensérazide
+15- Parmi les propositions suivantes concernant Escherichia coli, laquelle est fausse ?
+a- C'est l'espèce bactérienne la plus fréquemment responsable de cystites
+b- Les souches entérotoxinogènes sont responsables de diarrhées du voyageur
+c- Les souches productrices de pénicillinase sont sensibles au céfotaxime
+a
+US

@@ -1,16 +1,16 @@
 c) Unc alcalose métabolique
-154 Lequel de ces produits est un anticoms monoclonal humanisé utilisé dans la
+154. Lequel de ces produits est un anticoms monoclonal humanisé utilisé dans la
 prise en charge du cancer du sein
 a) Transturumab
-b) Rituviniab
-c) Vedolirumab
-d) Infliximah
-e) Perturumab
+b) Rituvimab
+c) Vedolisumab
+d) Infiximah
+e) Pertusumab
 155- Le terme plantibodies correspond
-à) Au mode de conservation des anticorps monoclonaux
-b) A l'utilisation des plantes génétiquement modifiées pour produire des anticorps
-c) À la production d'anticoms par des cellules de cultures tissulaires
-d) À la fixation des anticorps à un suppon
+à) Au made de conservation des anticorps monoclonaux
+b) A l’utilisation des plantes génétiquement modifiées pour produire des anticorps
+€) À la production d'anticoms par des cellules de cultures tissulaires
+d) À la fixation des anticoms à un support
 €) Au mode d'administration des anticoms
 1S6- Les cellules CAR T consistent
 8) À activer les cellules immunitaires
@@ -22,16 +22,16 @@ c) A immortaliser les cellules T cytotoxiques
 a) À des cellules dendritiques
 b) À des cellules macrophagiques
 c) À des cellules lymphocytaires B
-dy À des cellules Natural Killer
+d) À des cellules Natural Killer
 ce) À des cellules lymphocytaires T
-ISR- Lequel de ces vaccins est un vaccin thérapeutique dirigé contre le cancer de La
+I SR- Lequel de ces vaccins est un vaccin thérapeutique dirigé contre le cancer de La
 &- prostate
 a) Sipuleucel-T
 b) Anti Covid 19 de Moderna
-c) Covaxin de Bharat Biotech
-e d) Sinovac
+€) Covaxin de Bharat Biotech
+a d) Sinovac
 c) Priorix
-159. Les vaccins thérapeutiques contre les cancers ont en théorie pour avantage :
+159- Les vaccins thérapeutiques contre les cancers ont en théorie pour avantage :
 a) La prévention de tous les cancers
 b) L'immunisation conue les cancers
 c) Une seule administration
