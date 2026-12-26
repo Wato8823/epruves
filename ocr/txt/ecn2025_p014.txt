@@ -1,43 +1,43 @@
-2 Le PBF (696707393)
-Coe: priment toujours CD4 et CD8
-S ont localisés principalement dans les ganglions lymphatiques
-sor incapables de sécréter des cytokines
-Parm les propositions suivantes concernant les syndromes mononucléosiques, laquelle est
+Le PDF (6967075392) |
+c-  Coexpriment toujours CD4 et CDS
+d- Sont localisés principalement dans les ganglions lymphatiques
+e- Sont incapables de sécréter des cytokines
+65- Parmi les propositions suivantes concernant les syndromes mononucléosiques, laquelle est
 fausse?
-1 s'accompagnent toujours d'une hyperlymphocytose
-; Une élévation des polynucléaires basophiles est fréquente au cours de leur évolution
-1 ne toxoplasmose peut en être la cause
-Ur e hépatite virale peut en être la cause
-Un à anémie hémolytique auto-immune est une complication possible au cours de leur évolution
->
-Par i ces propositions, laquelle n’est pas une indication des corticoïdes ?
-\némie hémolytique auto-immune
-Jépatite chronique active ;
-hme grave
-ième de Quincke
-ement des affections respiratoires récidivantes
-quelle de ces affirmations est fausse? La polyarthrite rhumatoïde :
-ne maladie auto-immune systémique
-relativement fréquente
-t survenir à tous les âges
-nène souvent à la présence du facteur rhumatoïde dans le sang
-raîne une anémie
--mi ces auto-anticorps, lequel est le plus spécifique du lupus ?
-i-ADN natif
-ti-SSA
-ti-Smith
-ti-Histones ;
-iti-Nucléosomes
-ropos du Lupus et de la Polyarthrite Rhumatoïde, laquelle de ces propositions est exacte :
-> lupus systémique est une maladie de la femme jeune avec une prévalence de 0.5 %.
-1 recherche des IgG anti-ADN natifs est un très bon marqueur dans le cadre du diagnostic de la
-lyarthrite Rhumatoïde.
-exposition solaire, les oestrogènes, et certains médicaments peuvent être des facteurs favorisants
-pparition d'un Lupus.
-PR est le plus fréquent des rhumatismes inflammatoire aigue.
-s autos AC antinucléaire sont observés dans le Lupus avec une prévalence de 100% et son
-cherchés par le test de FAAR en radio-immunologie.
-rmi les situations pathologiques suivantes, laquelle n'est pas une contre-indication absolue à
-mploi de l'aspirine ?
-Icè gastro-intestinal en évolution
-| 17 |
+a- Ils s'accompagnent toujours d'une hyperlymphocytose
+b- Une élévation des polynucléaires basophiles est fréquente au cours de leur évolution
+c- Une toxoplasmose peut en être la cause
+d- Une hépatite virale peut en être la cause |
+e- Une anémie hémolytique auto-immune est une complication possible au cours de leur évolution |
+66- Parmi ces propositions, laquelle n’est pas une indication des corticoïdes ? |
+a- Anémie hémolytique auto-immune
+b- Hépatite chronique active
+c- Asthme grave |
+d- OEdème de Quincke |
+e- Traitement des affections respiratoires récidivantes
+67- Laquelle de ces affirmations est fausse? La polyarthrite rhumatoïde : |
+a- Est une maladie auto-immune systémique |
+b- Est relativement fréquente |
+c- Peut survenir à tous les âges
+d- Amène souvent à la présence du facteur rhumatoïde dans le sang
+e- Entraîne une anémie |
+68- Parmi ces auto-anticorps, lequel est le plus spécifique du lupus ?
+a- Anti-ADN natif |
+b- Anti-SSA |
+c- Anti-Smith |
+d- Anti-Histones
+e- Anti-Nucléosomes
+69- A propos du Lupus et de la Polyarthrite Rhumatoïde, laquelle de ces propositions est exacte :
+a- Le lupus systémique est une maladie de la femme jeune avec une prévalence de 0.5 %.
+b- La recherche des IgG anti-ADN natifs est un très bon marqueur dans le cadre du diagnostic de la
+Polyarthrite Rhumatoïde. |
+c- L'exposition solaire, les oestrogènes, et certains médicaments peuvent être des facteurs favorisants |
+l'apparition d'un Lupus. |
+d- La PR est le plus fréquent des rhumatismes inflammatoire aigue. |
+e- Les autos AC antinucléaire sont observés dans le Lupus avec une prévalence de 100% et son |
+recherchés par le test de FAAR en radio-immunologie.
+70- Parmi les situations pathologiques suivantes, laquelle n'est pas une contre-indication absolue à
+l'emploi de l'aspirine ?
+a- Ulcère gastro-intestinal en évolution |
+ES |
+7

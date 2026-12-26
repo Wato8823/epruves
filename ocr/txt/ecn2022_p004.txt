@@ -1,41 +1,41 @@
-%
-jassification des produits du CMIE
-12- laquelle de ces propriétés entre dans la cla:
+‘
+; la classification des produits du CMH
+13- laquelle de ces propriétés entré dans la
 ay L'expression phénotypique
-by La taille «le la molécule
-c) La complexité de In molécule
-La densité cellulaire de la molécule
-ec) Le nombre d'allèles identifiés.
-13- Les gènes IILA sont localisés
+b} La taille de la molécule
+c) La complexité de la molécule
+el) La densité cellulaire de la molécule
+ce) Le nombre d'allèles identifiés,
+13- Les gènes IILLA sont localisés
 a) Sur le bras long du chromosome |
-b) Sur le bras long du chromosame 2 '
-cy Sur le bras court du chromosome J4
+by Sur le bras long du chromosome 2 '
+cy Sur le bras court du chromosome 14
 dy Sur le bras court du chromosome Ÿ
 e) Sur lc bras court du chromosome 6 : ;
-14- laquelle de ces protéines n’est pas codée par un gêne de classe HIT du CMH
+14-1 aquelle de ces protéines n'est pas codée par un gêne de classe III du CMH
 a) Lecytochrome P450, 21 hydroxylase
-b) Hicat shock protein 70 Ç
-* €) La protéine C2 du système du complément °
-d) Le tumor necrosis factor : ‘ ;
+b) Hicat shock protein 70 '
+* €) La protéine C2 du système du complément ‘
+d) Le tumor necrosis factor : ;
 e) La protéine HLA C ,
-15- Laquelle de ces méthodes permet de mettre en évidence un contact avéc un marqueur ,
-immunologique donné :
-n) Letypage lymphocytaire
+15- Laquelle de ces méthodes permet de mettre en évidence un contact avéc un marqueur ‘
+immunologique donné L
+a) Letypage lymphocytaire
 h) Le groupage sanguin
 c) La recherche des anticorps par la technique ELISA
-d) Le dosage des cytokincs
+d} Le dosage des cytokincs
 ce) Le dosage du complément
-16- Laquelle de ces lechniques n'utilise pas la réaction antigéne-anticorps
--#) La réaction d'agglutination ‘
-b) La cytométric en flux
+16- Laquelle de ces lechniques n'utilise pas la réaction anligéne-anticorps
+- 4) La réaction d'agglutination
+by La cytométric en flux
 c) La technique ELISA ‘
-d) L'électraphorèse :
+d) L'électrophorèse :
 c) La réaction de précipitation
-17-Lequel de ces tests ct techniques ne | “Tvsai
-a) Les tests de neutralysation permet pas la détection où la mosure des antigènes
+17-Lequel de ces tests ct techniques | tnt
+a) Les tests de neutralysation NE permet pas la détection où la mesure des antigènes
 b) Les tests de biologie moléculaire
 c) Les tests d’agelutination
 dy Les tests de précipitation
-<) Les techniques immunocnzymatiques
+<) Les techniques immunoenzymatiques ‘Ç
 3
 Scanné avec CamScanner

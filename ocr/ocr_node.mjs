@@ -15,7 +15,7 @@ const worker = await createWorker('fra', 1, {
     }
   },
 });
-const { data } = await worker.recognize(img);
+const { data } = await worker.recognize(img, { tessedit_pageseg_mode: '6', user_defined_dpi: '300' });
 await worker.terminate();
 const fs = await import('fs');
 fs.writeFileSync(out, data.text, 'utf8');
